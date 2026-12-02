@@ -78,6 +78,7 @@ function app_topbar(string $title, string $subtitle, string $active = ''): void
             'data_mahasiswa.php' => 'mahasiswa',
             'form_mahasiswa.php' => 'tambah',
             'crud_mahasiswa.php' => 'crud_mahasiswa',
+            'edit_mahasiswa.php' => 'crud_mahasiswa',
             'crud_media.php' => 'crud_media',
             'form_media.php' => 'crud_media',
             'edit_media.php' => 'crud_media',

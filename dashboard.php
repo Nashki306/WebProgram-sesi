@@ -31,7 +31,7 @@ $namaDepan = preg_split('/\s+/', trim($nama))[0] ?: $nama;
                 <div class="welcome-copy">
                     <span class="eyebrow eyebrow-light">Selamat Datang di Website Pribadi Saya</span>
                     <h1>About Me & My Collage Assignments.</h1>
-                    <p>Terus belajar, berkembang, dan mencoba hal baru untuk menjadi pribadi yang lebih baik setiap hariny"</p>
+                    <p>Terus belajar, berkembang, dan mencoba hal baru untuk menjadi pribadi yang lebih baik setiap harinya"</p>
                     <a class="button button-white" href="index.php">Lihat profil saya <?= app_icon('arrow') ?></a>
                 </div>
                 <div class="welcome-art" aria-hidden="true">
@@ -42,7 +42,7 @@ $namaDepan = preg_split('/\s+/', trim($nama))[0] ?: $nama;
 
             <div class="section-heading"><div><span class="eyebrow">OVERVIEW</span><h2>Ringkasan</h2><p>Informasi singkat.</p></div></div>
             <section class="stats-grid" aria-label="Ringkasan data">
-                <article class="stat-card"><div class="stat-icon stat-purple"><?= app_icon('database') ?></div><div class="stat-label">Total mahasiswa</div><div class="stat-number"><?= number_format($jumlahMahasiswa, 0, ',', '.') ?></div><div class="stat-foot"><?= $dbReady ? 'Data yang tersimpan di database' : 'Database belum siap atau tabel belum tersedia' ?></div></article>
+                <article class="stat-card"><div class="stat-icon stat-purple"><?= app_icon('database') ?></div><div class="stat-label">Total mahasiswa</div><div class="stat-number" id="dashboardTotalMahasiswa"><?= number_format($jumlahMahasiswa, 0, ',', '.') ?></div><div class="stat-foot" id="dashboardApiFoot"><?= $dbReady ? 'Data yang tersimpan di database' : 'Database belum siap atau tabel belum tersedia' ?></div></article>
                 <article class="stat-card"><div class="stat-icon stat-blue"><?= app_icon('layout') ?></div><div class="stat-label">Area pembelajaran</div><div class="stat-number">03</div><div class="stat-foot">Biodata, layout, dan pengelolaan data</div></article>
                 <article class="stat-card"><div class="stat-icon stat-green"><?= app_icon('shield') ?></div><div class="stat-label">Status akun</div><div class="stat-number stat-number-label">Aktif</div><div class="stat-foot"><span class="status-dot"></span> Login berhasil dan sesi terlindungi</div></article>
             </section>
@@ -59,6 +59,6 @@ $namaDepan = preg_split('/\s+/', trim($nama))[0] ?: $nama;
         <?php app_footer(); ?>
     </div>
 </div>
-<script src="app.js"></script>
+<script src="app.js?v=<?= time() ?>"></script>
 </body>
 </html>
